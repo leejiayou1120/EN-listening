@@ -56,7 +56,7 @@ genai.configure(api_key=api_key)
 # 📱 APP 介面佈局
 # ==========================================
 
-st.title("🎧 英文聽力解題")
+st.title("🎧 英文聽力解題gemini-2.5-flash")
 
 # --- 1. 最上面：錄音區 ---
 st.markdown("### 1. 錄製聲音")
@@ -127,4 +127,5 @@ if start_button:
                     st.markdown(response.text)
 
                 except Exception as e:
+
                     st.error(f"發生錯誤：{e}")
